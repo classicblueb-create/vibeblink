@@ -1,0 +1,315 @@
+
+{
+  "nav": {
+    "logo": "VYBLINK AI",
+    "pricing": "Pricing",
+    "login": "Log in",
+    "settings": "Settings",
+    "prompt_library": "Prompt Library",
+    "admin_panel": "Admin Panel"
+  },
+  "landing": {
+    "hero": {
+      "title": "Generate your vibe in a blink.",
+      "subtitle": "VYBLINK AI turns your ideas, moods, and energy into visual creations — instantly.",
+      "cta_primary": "Create Now",
+      "cta_secondary": "Explore Gallery",
+      "micro_tagline": "Where your vibe meets light."
+    },
+    "trust": {
+      "label": "Works with:",
+      "items": "Gemini • Veo • Stripe • PromptPay"
+    },
+    "values": {
+      "upload": {
+        "title": "Easy Upload",
+        "desc": "Supports PNG/JPG/WEBP; mobile-friendly"
+      },
+      "ai": {
+        "title": "AI Plans It All",
+        "desc": "Auto scene/lighting/tone to fit your product"
+      },
+      "variants": {
+        "title": "Multiple Results",
+        "desc": "4 variants per run + 3–5s video"
+      }
+    },
+    "how": {
+      "title": "How it works",
+      "steps": [
+        "Upload product image",
+        "Pick a concept or let AI suggest",
+        "Get 4 images plus a short video"
+      ]
+    },
+    "assistant": {
+      "title": "AI Assistant",
+      "placeholder": "Type product/style; let AI design scene & tone for you"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "subtitle": "Choose the plan that fits your work",
+      "note": "(Pay via Stripe or PromptPay)",
+      "cta": "See all plans"
+    },
+    "faq": {
+      "title": "FAQ",
+      "q1": "Which file types are supported?",
+      "a1": "PNG, JPG, WEBP up to 20MB",
+      "q2": "Is it mobile-friendly?",
+      "a2": "Yes — mobile-first experience",
+      "q3": "Do I need a credit card to start?",
+      "a3": "Not required for the Free Explorer plan."
+    }
+  },
+  "pricing_page": {
+    "title": "Choose Your Plan",
+    "subtitle": "Unlock your creative potential with the perfect plan.",
+    "note": "Payments are securely processed via Stripe or PromptPay.",
+    "cta": "Get Started",
+    "free_explorer": {
+      "title": "Free Explorer",
+      "price": "Free",
+      "duration": "to start",
+      "credits": "40 starting credits",
+      "cta": "Start for Free"
+    },
+    "creator_plan": {
+      "title": "Creator Plan",
+      "price": "199 THB",
+      "duration": "per purchase",
+      "credits": "400 credits"
+    },
+    "pro_studio": {
+      "title": "Pro Studio",
+      "price": "499 THB",
+      "duration": "per purchase",
+      "credits": "1,200 credits"
+    },
+    "elite_studio_plus": {
+      "title": "Elite Studio+",
+      "price": "1,099 THB",
+      "duration": "per purchase",
+      "credits": "3,500 credits"
+    }
+  },
+  "credit_preview": {
+    "text": "Total credits to be used: {{credits}}"
+  },
+  "common": {
+    "studio": "Studio",
+    "download": "Download",
+    "preview": "Click to Preview",
+    "processing": "Processing...",
+    "credits": "{{count}} credits",
+    "logout": "Logout",
+    "error_unexpected": "An unexpected error occurred. Please try again.",
+    "all_rights_reserved": "All rights reserved.",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "go_to_studio": "Go to Studio"
+  },
+  "login_modal": {
+    "welcome_title": "Welcome Back!",
+    "signup_title": "Create Account",
+    "welcome_subtitle": "Log in to continue to VYBLINK AI.",
+    "signup_subtitle": "Get started with your free account.",
+    "login_tab": "LOG IN",
+    "signup_tab": "SIGN UP",
+    "first_name_placeholder": "First Name",
+    "last_name_placeholder": "Last Name",
+    "email_placeholder": "Email Address",
+    "password_placeholder": "Password",
+    "login_button": "Log In",
+    "signup_button": "Create Account",
+    "or": "OR",
+    "google_button": "Continue with Google",
+    "error_user_not_found": "No account found with this email.",
+    "error_wrong_password": "Incorrect password. Please try again.",
+    "error_email_in_use": "This email is already registered. Please log in.",
+    "error_weak_password": "Password should be at least 6 characters.",
+    "error_full_name": "Please enter your full name."
+  },
+  "studio_select_page": {
+    "title": "Studio",
+    "subtitle": "Choose a module to start creating.",
+    "try_on_title": "AI Model Try-On",
+    "try_on_desc": "Generate realistic photos of your products on AI-generated models.",
+    "mockup_title": "Product Mockup",
+    "mockup_desc": "Create beautiful mockups for your products in various scenes.",
+    "prompt_library_title": "Prompt Library",
+    "prompt_library_desc": "Explore high-quality, curated prompts for your creative work."
+  },
+  "try_on_page": {
+    "title": "AI Model Try-On",
+    "upload_title": "1. Upload Assets",
+    "use_ai_model_toggle": "Use AI-Generated Model",
+    "upload_face_label": "Upload Face",
+    "upload_outfit_label": "Upload Outfit",
+    "file_types": "PNG, JPG, WEBP",
+    "required_field": "*",
+    "model_options_title": "2. AI Model Options",
+    "gender_label": "Gender",
+    "gender_female": "Female",
+    "gender_male": "Male",
+    "gender_neutral": "Neutral",
+    "skintone_label": "Skintone",
+    "skintone_light": "Light",
+    "skintone_medium": "Medium",
+    "skintone_dark": "Dark",
+    "body_type_label": "Body Type",
+    "body_type_slim": "Slim",
+    "body_type_normal": "Normal",
+    "body_type_curvy": "Curvy",
+    "body_type_athletic": "Athletic",
+    "scene_pose_title_ai": "3. Scene & Pose",
+    "scene_pose_title_user": "2. Scene & Pose",
+    "pose_label": "Pose (Optional)",
+    "pose_placeholder": "e.g., walking in the city",
+    "expression_label": "Expression (Optional)",
+    "expression_placeholder": "e.g., smiling, neutral",
+    "auto_pose_toggle": "AI Auto-Selects Pose",
+    "processing_rules_title": "Processing Rules",
+    "rule_face": "• Face: {{face_rule}}",
+    "rule_face_ai": "AI generates a new face",
+    "rule_face_user": "Use uploaded face (100% preservation)",
+    "rule_outfit": "• Outfit: Apply outfit from uploaded file (Virtual Try-On), matching shape/fabric/pattern.",
+    "rule_logo": "• Logo/Pattern: Avoid distortion of logos/fabric patterns.",
+    "generate_image_title": "Generate Still Images",
+    "generate_image_button": "✨ Generate ({{quantity}} images)",
+    "generating_image_button": "Generating...",
+    "image_credit_cost_note": "({{cost}} credits/image)",
+    "credit_deduction_note": "Credits will be deducted upon generation.",
+    "generate_video_button": "🎬 Generate Video (VEO-3)",
+    "generating_video_button": "Generating Video...",
+    "video_credit_cost_note": "Cost: {{cost}} credits / video (5–10 sec)",
+    "error_validation": "Please fill in all required fields.",
+    "error_login_required": "Please log in to generate.",
+    "error_video_login_required": "Please log in to generate videos.",
+    "error_video_upload_required": "Please upload required images before generating a video.",
+    "error_video_download": "Failed to download video.",
+    "results_image_title": "Results (Still Images)",
+    "results_video_title": "Results (Video)",
+    "results_image_placeholder": "Generated images will appear here.",
+    "results_video_placeholder": "Generated video will appear here."
+  },
+  "mockup_page": {
+    "upload_title": "1. Upload & Configure",
+    "upload_label": "Upload Product Image",
+    "upload_placeholder": "Click to upload",
+    "upload_file_types": "JPG, PNG, WEBP (Max 5MB)",
+    "style_label": "2. Select Mockup Style",
+    "style_dress": "👗 Shirt/Dress (on mannequin)",
+    "style_floating_shirt": "👕 Shirt (Floating)",
+    "style_cap": "🧢 Cap (Floating)",
+    "style_jeans": "👖 Jeans (Floating)",
+    "custom_prompt_label": "Custom Prompt",
+    "custom_prompt_placeholder": "Paste a copied prompt here to override the selected style...",
+    "generate_button": "Generate Mockup ({{cost}} credit)",
+    "generating_button": "Generating Mockup...",
+    "error_upload_required": "Please upload a product image first.",
+    "error_no_credits": "You have run out of credits!",
+    "error_invalid_file_type": "Invalid file type. Please upload a JPG, PNG, or WEBP file.",
+    "error_file_too_large": "File is too large. Please upload an image smaller than 5MB.",
+    "error_process_file": "Failed to process the image file.",
+    "results_title": "3. Preview Result",
+    "results_placeholder": "AI-generated mockup will appear here."
+  },
+  "settings_page": {
+    "title": "Settings",
+    "login_prompt": "Please log in to view settings.",
+    "profile_title": "Profile",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "email": "Email",
+    "save_button": "Save Changes",
+    "billing_title": "Billing",
+    "billing_desc": "Manage your subscription and payment details.",
+    "billing_button": "Manage Billing",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "unspecified": "Prefer not to say",
+    "profession": "Profession",
+    "save_success": "Profile saved successfully!",
+    "plan_info": "Plan & Credits",
+    "current_plan": "Current Plan: {{plan}}",
+    "credits_remaining": "Credits Remaining: {{count}}"
+  },
+  "ai_assistant": {
+    "ideas_title": "Here are a few ideas for you:",
+    "create_button": "Create with this idea",
+    "error_generic": "Sorry, the AI couldn't generate suggestions. Please try a different prompt."
+  },
+  "prompt_library_page": {
+    "title": "Prompt Library",
+    "subtitle": "Explore high-quality prompts to elevate your creations.",
+    "quick_copy_for_credits": "Copy ({{cost}} Credit)",
+    "quick_copy": "Quick Copy",
+    "use_in_studio": "Use in Studio",
+    "copied_toast": "Copied!",
+    "premium_badge": "Premium",
+    "request_prompt_button": "Request My Prompt",
+    "usage_tips_title": "Usage Tips:",
+    "tip1": "Adapt keywords to fit your product/brand.",
+    "tip2": "Use a model that matches the image style.",
+    "tip3": "Add specific keywords for unique results.",
+    "favorites_category": "Favorites"
+  },
+   "prompt_detail_page": {
+    "prompt_details_title": "Prompt Details",
+    "translate_button": "Translate to Thai",
+    "translating_button": "Translating...",
+    "show_original_button": "Show Original",
+    "copy_action": "Quick Copy Prompt",
+    "download_action": "Download JSON"
+  },
+  "purchase_popup": {
+    "title": "Insufficient Credits",
+    "subtitle": "Please select a plan to continue creating.",
+    "upgrade_button": "Upgrade"
+  },
+  "request_prompt_dialog": {
+    "title": "Request Custom Prompt",
+    "subtitle": "Describe your desired prompt and our team will craft it for you. (Pro & Elite only).",
+    "style_label": "Style",
+    "style_placeholder": "e.g., Minimalist, Vintage, Cinematic",
+    "mood_label": "Mood & Tone",
+    "mood_placeholder": "e.g., Warm, Vibrant, Mysterious",
+    "use_case_label": "Use Case",
+    "use_case_placeholder": "e.g., Instagram post, Facebook ad, Website banner",
+    "submit_button": "Submit Request",
+    "submitting_button": "Submitting...",
+    "success_message": "Request submitted! Our team will notify you by email when your prompt is ready."
+  },
+  "admin_page": {
+    "title": "Admin - Prompt Management",
+    "create_button": "Create New Prompt",
+    "table_image": "Image",
+    "table_title": "Title",
+    "table_category": "Category",
+    "table_cost": "Cost",
+    "table_premium": "Premium",
+    "table_actions": "Actions",
+    "yes": "Yes",
+    "no": "No",
+    "admin_mode": "Admin Mode",
+    "unlimited_credits": "Unlimited Credits",
+    "add_prompt_title": "Add New Prompt",
+    "edit_prompt_title": "Edit Prompt",
+    "form_title": "Prompt Title",
+    "form_category": "Category",
+    "form_tags": "Tags (comma-separated)",
+    "form_image_url": "Image URL",
+    "form_cost": "Cost (credits)",
+    "form_is_premium": "Is Premium?",
+    "form_model": "Model",
+    "form_prompt": "Main Prompt",
+    "form_negative_prompt": "Negative Prompt",
+    "delete_confirm_title": "Confirm Deletion",
+    "delete_confirm_text": "Are you sure you want to delete this prompt? This action cannot be undone.",
+    "prompt_saved": "Prompt saved successfully!"
+  }
+}

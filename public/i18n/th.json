@@ -1,0 +1,315 @@
+
+{
+  "nav": {
+    "logo": "VYBLINK AI",
+    "pricing": "ราคา",
+    "login": "เข้าสู่ระบบ",
+    "settings": "ตั้งค่า",
+    "prompt_library": "คลัง Prompt",
+    "admin_panel": "แผงควบคุมแอดมิน"
+  },
+  "landing": {
+    "hero": {
+      "title": "สร้าง Vibe ของคุณในพริบตา",
+      "subtitle": "VYBLINK AI เปลี่ยนไอเดีย อารมณ์ และพลังงานของคุณให้เป็นผลงานภาพ — ทันที",
+      "cta_primary": "สร้างเลย",
+      "cta_secondary": "ชมแกลเลอรี",
+      "micro_tagline": "ที่ที่ Vibe ของคุณมาบรรจบกับแสง"
+    },
+    "trust": {
+      "label": "ทำงานร่วมกับ:",
+      "items": "Gemini • Veo • Stripe • PromptPay"
+    },
+    "values": {
+      "upload": {
+        "title": "อัปโหลดง่าย",
+        "desc": "รองรับ PNG/JPG/WEBP, มือถือก็ทำได้"
+      },
+      "ai": {
+        "title": "AI คิดให้ครบ",
+        "desc": "ช่วยเลือกฉาก/แสง/โทนให้เข้ากับสินค้า"
+      },
+      "variants": {
+        "title": "ได้ผลลัพธ์หลากหลาย",
+        "desc": "สร้าง 4 เวอร์ชัน/ครั้ง + วิดีโอ 3–5 วินาที"
+      }
+    },
+    "how": {
+      "title": "วิธีการทำงาน",
+      "steps": [
+        "อัปโหลดภาพสินค้า",
+        "เลือกคอนเซ็ปต์หรือให้ AI แนะนำ",
+        "รับภาพ 4 แบบ พร้อมทำวิดีโอ"
+      ]
+    },
+    "assistant": {
+      "title": "AI Assistant",
+      "placeholder": "พิมพ์ชื่อสินค้า/สไตล์ที่อยากได้ แล้วปล่อยให้ AI ออกแบบฉากและโทนภาพให้คุณ"
+    },
+    "pricing": {
+      "title": "แพ็กเกจราคา",
+      "subtitle": "เลือกแพ็กเกจที่ใช่สำหรับงานของคุณ",
+      "note": "(จ่ายผ่าน Stripe หรือ PromptPay)",
+      "cta": "ดูแพ็กเกจทั้งหมด"
+    },
+    "faq": {
+      "title": "คำถามที่พบบ่อย",
+      "q1": "รองรับไฟล์อะไรบ้าง?",
+      "a1": "PNG, JPG, WEBP สูงสุด 20MB",
+      "q2": "ใช้บนมือถือได้ไหม?",
+      "a2": "ได้ ออกแบบแบบ mobile-first",
+      "q3": "ต้องใช้บัตรเครดิตสมัครไหม?",
+      "a3": "ไม่จำเป็นสำหรับแพ็กเกจ Free Explorer"
+    }
+  },
+  "pricing_page": {
+    "title": "เลือกแพ็กเกจของคุณ",
+    "subtitle": "ปลดล็อกศักยภาพความคิดสร้างสรรค์ของคุณด้วยแพ็กเกจที่ใช่",
+    "note": "การชำระเงินดำเนินการอย่างปลอดภัยผ่าน Stripe หรือ PromptPay",
+    "cta": "เริ่มต้นใช้งาน",
+    "free_explorer": {
+      "title": "Free Explorer",
+      "price": "ฟรี",
+      "duration": "เริ่มต้น",
+      "credits": "40 เครดิตเริ่มต้น",
+      "cta": "เริ่มต้นฟรี"
+    },
+    "creator_plan": {
+      "title": "Creator Plan",
+      "price": "199 บาท",
+      "duration": "ต่อการซื้อ",
+      "credits": "400 เครดิต"
+    },
+    "pro_studio": {
+      "title": "Pro Studio",
+      "price": "499 บาท",
+      "duration": "ต่อการซื้อ",
+      "credits": "1,200 เครดิต"
+    },
+    "elite_studio_plus": {
+      "title": "Elite Studio+",
+      "price": "1,099 บาท",
+      "duration": "ต่อการซื้อ",
+      "credits": "3,500 เครดิต"
+    }
+  },
+  "credit_preview": {
+    "text": "จะใช้เครดิตทั้งหมด: {{credits}} เครดิต"
+  },
+  "common": {
+    "studio": "สตูดิโอ",
+    "download": "ดาวน์โหลด",
+    "preview": "คลิกเพื่อดูตัวอย่าง",
+    "processing": "กำลังประมวลผล...",
+    "credits": "{{count}} เครดิต",
+    "logout": "ออกจากระบบ",
+    "error_unexpected": "เกิดข้อผิดพลาดที่ไม่คาดคิด กรุณาลองใหม่อีกครั้ง",
+    "all_rights_reserved": "สงวนลิขสิทธิ์",
+    "save": "บันทึก",
+    "cancel": "ยกเลิก",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "go_to_studio": "ไปที่สตูดิโอ"
+  },
+  "login_modal": {
+    "welcome_title": "ยินดีต้อนรับกลับ!",
+    "signup_title": "สร้างบัญชี",
+    "welcome_subtitle": "เข้าสู่ระบบเพื่อใช้งาน VYBLINK AI ต่อ",
+    "signup_subtitle": "เริ่มต้นใช้งานด้วยบัญชีฟรีของคุณ",
+    "login_tab": "เข้าสู่ระบบ",
+    "signup_tab": "สมัครสมาชิก",
+    "first_name_placeholder": "ชื่อจริง",
+    "last_name_placeholder": "นามสกุล",
+    "email_placeholder": "อีเมล",
+    "password_placeholder": "รหัสผ่าน",
+    "login_button": "เข้าสู่ระบบ",
+    "signup_button": "สร้างบัญชี",
+    "or": "หรือ",
+    "google_button": "เข้าสู่ระบบด้วย Google",
+    "error_user_not_found": "ไม่พบบัญชีที่ใช้อีเมลนี้",
+    "error_wrong_password": "รหัสผ่านไม่ถูกต้อง กรุณาลองใหม่",
+    "error_email_in_use": "อีเมลนี้ถูกลงทะเบียนแล้ว กรุณาเข้าสู่ระบบ",
+    "error_weak_password": "รหัสผ่านควรมีความยาวอย่างน้อย 6 ตัวอักษร",
+    "error_full_name": "กรุณากรอกชื่อและนามสกุลของคุณ"
+  },
+  "studio_select_page": {
+    "title": "สตูดิโอ",
+    "subtitle": "เลือกโมดูลเพื่อเริ่มสร้างสรรค์ผลงาน",
+    "try_on_title": "AI Model Try-On",
+    "try_on_desc": "สร้างภาพสินค้าของคุณบนโมเดลที่สร้างโดย AI",
+    "mockup_title": "Product Mockup",
+    "mockup_desc": "สร้าง mockup สวยๆ สำหรับสินค้าของคุณในฉากต่างๆ",
+    "prompt_library_title": "คลัง Prompt",
+    "prompt_library_desc": "เลือกใช้ Prompt คุณภาพสูงที่คัดสรรมาเพื่องานของคุณ"
+  },
+  "try_on_page": {
+    "title": "AI Model Try-On",
+    "upload_title": "1. อัปโหลดไฟล์",
+    "use_ai_model_toggle": "ใช้โมเดลที่สร้างโดย AI",
+    "upload_face_label": "อัปโหลดใบหน้า",
+    "upload_outfit_label": "อัปโหลดเสื้อผ้า",
+    "file_types": "PNG, JPG, WEBP",
+    "required_field": "*",
+    "model_options_title": "2. ตั้งค่าโมเดล AI",
+    "gender_label": "เพศ",
+    "gender_female": "หญิง",
+    "gender_male": "ชาย",
+    "gender_neutral": "ไม่ระบุ",
+    "skintone_label": "สีผิว",
+    "skintone_light": "ขาว",
+    "skintone_medium": "ปานกลาง",
+    "skintone_dark": "เข้ม",
+    "body_type_label": "รูปร่าง",
+    "body_type_slim": "ผอม",
+    "body_type_normal": "ปกติ",
+    "body_type_curvy": "มีส่วนโค้ง",
+    "body_type_athletic": "นักกีฬา",
+    "scene_pose_title_ai": "3. ฉากและท่าโพส",
+    "scene_pose_title_user": "2. ฉากและท่าโพส",
+    "pose_label": "ท่าโพส (ไม่บังคับ)",
+    "pose_placeholder": "เช่น กำลังเดินในเมือง",
+    "expression_label": "สีหน้า (ไม่บังคับ)",
+    "expression_placeholder": "เช่น ยิ้ม, ปกติ",
+    "auto_pose_toggle": "AI เลือกโพสให้อัตโนมัติ",
+    "processing_rules_title": "ข้อกำหนดการประมวลผล",
+    "rule_face": "• ใบหน้า: {{face_rule}}",
+    "rule_face_ai": "AI สร้างใบหน้าใหม่",
+    "rule_face_user": "ใช้ใบหน้าที่อัปโหลด (คงเดิม 100%)",
+    "rule_outfit": "• เสื้อผ้า: ใส่ชุดจากไฟล์ที่อัปโหลด (Virtual Try-On) ให้เหมือนทรง/ผ้า/ลายเดิม",
+    "rule_logo": "• โลโก้/ลาย: หลีกเลี่ยงการบิดเบือนโลโก้/ลายผ้า",
+    "generate_image_title": "สร้างภาพนิ่ง",
+    "generate_image_button": "✨ สร้างภาพ ({{quantity}} แบบ)",
+    "generating_image_button": "กำลังสร้าง...",
+    "image_credit_cost_note": "({{cost}} เครดิต/ภาพ)",
+    "credit_deduction_note": "ระบบจะหักเครดิตเมื่อสร้างผลงาน",
+    "generate_video_button": "🎬 สร้างวิดีโอ (VEO-3)",
+    "generating_video_button": "กำลังสร้างวิดีโอ...",
+    "video_credit_cost_note": "ใช้ {{cost}} เครดิต / วิดีโอ (5–10 วินาที)",
+    "error_validation": "กรุณากรอกข้อมูลที่จำเป็นให้ครบถ้วน",
+    "error_login_required": "กรุณาเข้าสู่ระบบเพื่อสร้างภาพ",
+    "error_video_login_required": "กรุณาเข้าสู่ระบบเพื่อสร้างวิดีโอ",
+    "error_video_upload_required": "กรุณาอัปโหลดรูปภาพที่จำเป็นก่อนสร้างวิดีโอ",
+    "error_video_download": "ไม่สามารถดาวน์โหลดวิดีโอได้",
+    "results_image_title": "ผลลัพธ์ (ภาพนิ่ง)",
+    "results_video_title": "ผลลัพธ์ (วิดีโอ)",
+    "results_image_placeholder": "ภาพที่สร้างจะแสดงที่นี่",
+    "results_video_placeholder": "วิดีโอที่สร้างจะแสดงที่นี่"
+  },
+  "mockup_page": {
+    "upload_title": "1. อัปโหลดและตั้งค่า",
+    "upload_label": "อัปโหลดรูปภาพสินค้า",
+    "upload_placeholder": "คลิกเพื่ออัปโหลด",
+    "upload_file_types": "JPG, PNG, WEBP (สูงสุด 5MB)",
+    "style_label": "2. เลือกสไตล์ของ Mockup",
+    "style_dress": "👗 เสื้อ/เดรส (โชว์บนหุ่น)",
+    "style_floating_shirt": "👕 เสื้อ (ลอย)",
+    "style_cap": "🧢 หมวก (ลอย)",
+    "style_jeans": "👖 กางเกงยีนส์ (ลอย)",
+    "custom_prompt_label": "Prompt แบบกำหนดเอง",
+    "custom_prompt_placeholder": "วาง Prompt ที่คัดลอกมาที่นี่เพื่อใช้แทนสไตล์ที่เลือก...",
+    "generate_button": "สร้าง Mockup ({{cost}} เครดิต)",
+    "generating_button": "กำลังสร้าง Mockup...",
+    "error_upload_required": "กรุณาอัปโหลดรูปภาพสินค้าก่อน",
+    "error_no_credits": "เครดิตของคุณหมดแล้ว!",
+    "error_invalid_file_type": "ประเภทไฟล์ไม่ถูกต้อง กรุณาอัปโหลดไฟล์ JPG, PNG, หรือ WEBP",
+    "error_file_too_large": "ไฟล์มีขนาดใหญ่เกินไป กรุณาอัปโหลดภาพที่มีขนาดเล็กกว่า 5MB",
+    "error_process_file": "ไม่สามารถประมวลผลไฟล์ภาพได้",
+    "results_title": "3. ดูตัวอย่างผลลัพธ์",
+    "results_placeholder": "Mockup ที่สร้างด้วย AI จะปรากฏที่นี่"
+  },
+  "settings_page": {
+    "title": "ตั้งค่า",
+    "login_prompt": "กรุณาเข้าสู่ระบบเพื่อดูการตั้งค่า",
+    "profile_title": "โปรไฟล์",
+    "first_name": "ชื่อจริง",
+    "last_name": "นามสกุล",
+    "email": "อีเมล",
+    "save_button": "บันทึกการเปลี่ยนแปลง",
+    "billing_title": "การเรียกเก็บเงิน",
+    "billing_desc": "จัดการการสมัครสมาชิกและรายละเอียดการชำระเงินของคุณ",
+    "billing_button": "จัดการการเรียกเก็บเงิน",
+    "gender": "เพศ",
+    "male": "ชาย",
+    "female": "หญิง",
+    "unspecified": "ไม่ระบุ",
+    "profession": "อาชีพ",
+    "save_success": "บันทึกโปรไฟล์เรียบร้อยแล้ว!",
+    "plan_info": "แพ็กเกจและเครดิต",
+    "current_plan": "แพ็กเกจปัจจุบัน: {{plan}}",
+    "credits_remaining": "เครดิตคงเหลือ: {{count}} เครดิต"
+  },
+  "ai_assistant": {
+    "ideas_title": "เรามีไอเดียมาแนะนำ:",
+    "create_button": "สร้างด้วยไอเดียนี้",
+    "error_generic": "ขออภัย AI ไม่สามารถสร้างคำแนะนำได้ กรุณาลองใช้คำค้นหาอื่น"
+  },
+  "prompt_library_page": {
+    "title": "คลัง Prompt",
+    "subtitle": "เลือกสรร Prompt คุณภาพสูงเพื่อยกระดับผลงานของคุณ",
+    "quick_copy_for_credits": "คัดลอก ({{cost}} เครดิต)",
+    "quick_copy": "คัดลอกด่วน",
+    "use_in_studio": "ใช้ในสตูดิโอ",
+    "copied_toast": "คัดลอกแล้ว!",
+    "premium_badge": "พรีเมียม",
+    "request_prompt_button": "ขอ Prompt พิเศษ",
+    "usage_tips_title": "เคล็ดลับการใช้งาน:",
+    "tip1": "ปรับคำให้ตรงกับสินค้า/แบรนด์",
+    "tip2": "ใช้โมเดลที่เหมาะกับสไตล์ภาพ",
+    "tip3": "เพิ่ม keyword เพื่อให้ได้ผลลัพธ์เฉพาะ",
+    "favorites_category": "รายการโปรด"
+  },
+  "prompt_detail_page": {
+    "prompt_details_title": "รายละเอียด Prompt",
+    "translate_button": "แปลเป็นภาษาไทย",
+    "translating_button": "กำลังแปล...",
+    "show_original_button": "แสดงต้นฉบับ",
+    "copy_action": "คัดลอก Prompt",
+    "download_action": "ดาวน์โหลด JSON"
+  },
+  "purchase_popup": {
+    "title": "เครดิตไม่เพียงพอ",
+    "subtitle": "กรุณาเลือกแพ็กเกจเพื่อทำงานต่อ",
+    "upgrade_button": "อัปเกรด"
+  },
+  "request_prompt_dialog": {
+    "title": "ขอ Prompt แบบกำหนดเอง",
+    "subtitle": "อธิบาย Prompt ที่คุณต้องการ แล้วทีมงานของเราจะสร้างให้ (เฉพาะแผน Pro และ Elite)",
+    "style_label": "สไตล์",
+    "style_placeholder": "เช่น มินิมอล, วินเทจ, ภาพยนตร์",
+    "mood_label": "อารมณ์และโทน",
+    "mood_placeholder": "เช่น อบอุ่น, สดใส, ลึกลับ",
+    "use_case_label": "การนำไปใช้",
+    "use_case_placeholder": "เช่น โพสต์ลง Instagram, โฆษณา Facebook, ภาพหน้าปกเว็บไซต์",
+    "submit_button": "ส่งคำขอ",
+    "submitting_button": "กำลังส่ง...",
+    "success_message": "ส่งคำขอของคุณเรียบร้อยแล้ว! ทีมงานจะติดต่อกลับทางอีเมลเมื่อ Prompt พร้อมใช้งาน"
+  },
+   "admin_page": {
+    "title": "แอดมิน - จัดการ Prompt",
+    "create_button": "สร้าง Prompt ใหม่",
+    "table_image": "รูปภาพ",
+    "table_title": "ชื่อ",
+    "table_category": "หมวดหมู่",
+    "table_cost": "ราคา",
+    "table_premium": "พรีเมียม",
+    "table_actions": "การกระทำ",
+    "yes": "ใช่",
+    "no": "ไม่",
+    "admin_mode": "โหมดแอดมิน",
+    "unlimited_credits": "เครดิตไม่จำกัด",
+    "add_prompt_title": "เพิ่ม Prompt ใหม่",
+    "edit_prompt_title": "แก้ไข Prompt",
+    "form_title": "ชื่อ Prompt",
+    "form_category": "หมวดหมู่",
+    "form_tags": "แท็ก (คั่นด้วยจุลภาค)",
+    "form_image_url": "URL รูปภาพ",
+    "form_cost": "ราคา (เครดิต)",
+    "form_is_premium": "เป็น Premium?",
+    "form_model": "โมเดล",
+    "form_prompt": "Prompt หลัก",
+    "form_negative_prompt": "Negative Prompt",
+    "delete_confirm_title": "ยืนยันการลบ",
+    "delete_confirm_text": "คุณแน่ใจหรือไม่ว่าต้องการลบ Prompt นี้? การกระทำนี้ไม่สามารถย้อนกลับได้",
+    "prompt_saved": "บันทึก Prompt เรียบร้อยแล้ว"
+  }
+}
